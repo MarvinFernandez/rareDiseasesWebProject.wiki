@@ -1,2 +1,4 @@
+With the use of Django, a Web Application was developed, which allows the retrieval and consultation of the information stored in the database of resources on Rare Diseases. Through a GUI the access to this information has been improved with respect to previous projects, creating a more intuitive environment for the user. Additionally, a communication mechanism was created between users and the administrator of the website, allowing the publication of news and the sending of inquiries.
+
 ![](https://github.com/MarvinFernandez/rareDiseasesWebProject/blob/main/Demo.gif)
 ![](https://github.com/MarvinFernandez/rareDiseasesWebProject/blob/main/Demo2.gif)
